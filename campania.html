@@ -9,32 +9,31 @@
   <link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="script.js">
   
+  
+  <link rel="stylesheet" href="responsive.css" />
 </head>
 
-<body>
-  <body style="overflow-x: hidden;">
+<body style="overflow-x: hidden;">
 
   <div style="height: 30px; width: 100%; background-color: #000000;"></div>
 
-  <button class="abrir-menu"><i class="bi bi-list"></i></button>
+  <button class="abrir-menu" aria-label="Abrir menú"><i class="bi bi-list"></i></button>
 
   <nav class="nav-menu subtitulo-especial" id="menu">
-    <button class="cerrar-menu"><i class="bi bi-x-lg"></i></button>
+    <button class="cerrar-menu" aria-label="Cerrar menú"><i class="bi bi-x-lg"></i></button>
     <ul class="nav-list">
-                  <a href="america-latina.html"><li>América Latina</li></a>
-
-      <li>Estados Unidos</li>
-      <li>Mundo</li>
-      <li>Más Popular</li>
-      <a href="newsletters.html"><li>Newsletters</li></a>
-      <a href="campaña.html"><li>Campaña del mes</li></a>
-      <li>Negocios</li>
-      <li>Ciencia y Tecnología</li>
-      <li>Cultura</li>
-      <li>Estilo y Deporte</li>
-      <li>Opinión</li>
+      <li><a href="america-latina.html">América Latina</a></li>
+      <li><a href="#">Estados Unidos</a></li>
+      <li><a href="#">Mundo</a></li>
+      <li><a href="#">Más Popular</a></li>
+      <li><a href="newsletters.html">Newsletters</a></li>
+      <li><a href="campania.html">Campaña del mes</a></li>
+      <li><a href="#">Negocios</a></li>
+      <li><a href="#">Ciencia y Tecnología</a></li>
+      <li><a href="#">Cultura</a></li>
+      <li><a href="#">Estilo y Deporte</a></li>
+      <li><a href="#">Opinión</a></li>
     </ul>
   </nav>
 
@@ -53,7 +52,7 @@
 
 <section class="campania">
   <h3>Campaña del mes: involucrate para incluir a las personas con autismo</h3>
-  <img src="cm.jpg">
+  <img src="cm.jpg" alt="Campaña del mes">
   <p>Se cree que el autismo es una condición que tiene una de cada 36 personas. Aunque como sociedad hemos hecho avances, en materia de inclusión, quienes tienen una condicón del espectro autista aún enfrentan muchas barreras, por ejemplo, para acceder a empleaos. En el 2007, la ONU designó el 2 de abril como el Día Mundial de Concienciación sobre el Autismo. En un principio, para informar sobre esta condición. "Diecisiete años después, ya no se trata solo de concienciar a la opinión pública, sino de promover la aceptación y el aprecio de las personas autistas y de su contribución a la sociedad", señala la ONU</p>
   <p>Nosotros tomamos la fecha y, en nuestra campaña del mes, listamos varias iniciativas para ayudarte a ser parte del movimiento inclusivo.</p>
 
@@ -81,7 +80,7 @@
     </div>
 
     <div class="nota-card">
-      <img src="mente.jpeg" alt="Abrir la mente" class="nota-imagen">
+      <img loading="lazy" src="mente.jpeg" alt="Abrir la mente" class="nota-imagen">
       <div class="nota-contenido">
         <h4>Abrir la mente, abrir el corazón</h4>
         <p>A través de testimonios, información y espacios de escucha, invitamos a la comunidad a compartir, reflexionar y apoyarse mutuamente. Porque hablar sana, y escuchar también.</p>
@@ -90,81 +89,52 @@
 
   </div>
 </section>
-<h4>Segui leyendo..</h4>
- 
-<section style="margin-top: 100px; background-color: #000000; padding: 30px 0;">
-  <h2 class="subtitulo-especial" style="color: white; width: calc(100% - 40px); margin: 0 auto 20px auto; margin-left: 50px;">Más Popular</h2>
-      
-        <div style="position: relative; width: 100%; overflow: hidden;">
-      
-          <button onclick="scrollGallery(-1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); z-index: 2; background: rgba(0,0,0,0.5); color: white; border: none; font-size: 24px; padding: 10px; cursor: pointer;">←</button>
-      
-          <div id="galeria-scroll" style="overflow-x: auto; scroll-behavior: smooth; padding: 0 60px;">
-            <div style="display: flex; gap: 16px; width: max-content;">
-      
-              <div style="width: 320px; flex-shrink: 0; background-color: #111; border-radius: 6px; overflow: hidden;">
-                <img src="mp1.webp" alt="Irán" style="width: 100%; height: 200px; object-fit: cover;">
-                <div style="padding: 12px; color: white; font-size: 15px;">
-                  Irán alista misiles para posibles represalias contra bases de EE. UU., dicen funcionarios
-                </div>
-              </div>
-      
-              <div style="width: 320px; flex-shrink: 0; background-color: #111; border-radius: 6px; overflow: hidden;">
-                <img src="mp2.webp" alt="Guerra" style="width: 100%; height: 200px; object-fit: cover;">
-                <div style="padding: 12px; color: white; font-size: 15px;">
-                  Sin una salida clara, la guerra entre Israel e Irán podría durar semanas
-                </div>
-              </div>
-  
-              <div style="width: 320px; flex-shrink: 0; background-color: #111; border-radius: 6px; overflow: hidden;">
-                <img src="mp3.webp" alt="Cristina" style="width: 100%; height: 200px; object-fit: cover;">
-                <div style="padding: 12px; color: white; font-size: 15px;">
-                  Cristina Fernández de Kirchner es condenada a prisión en Argentina
-                </div>
-              </div>
-      
-              <div style="width: 320px; flex-shrink: 0; background-color: #111; border-radius: 6px; overflow: hidden;">
-                <img src="mp4.webp" alt="Colombia" style="width: 100%; height: 200px; object-fit: cover;">
-                <div style="padding: 12px; color: white; font-size: 15px;">
-                  Atentado contra un senador colombiano en un acto de campaña
-                </div>
-              </div>
-      
-              <div style="width: 320px; flex-shrink: 0; background-color: #111; border-radius: 6px; overflow: hidden;">
-                <img src="mp5.webp" alt="Hamas" style="width: 100%; height: 200px; object-fit: cover;">
-                <div style="padding: 12px; color: white; font-size: 15px;">
-                  Hamas lanza ataque sorpresivo mientras crecen tensiones regionales
-                </div>
-              </div>
-      
-            </div>
-          </div>
-      
-          <button onclick="scrollGallery(1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); z-index: 2; background: rgba(0,0,0,0.5); color: white; border: none; font-size: 24px; padding: 10px; cursor: pointer;">→</button>
-      
-        </div>
-      </section>
+</main>
 
-<script>
-  function scrollGallery(direction) {
-    const gallery = document.getElementById('galeria-scroll');
-    const scrollAmount = gallery.offsetWidth * 0.6;
-    gallery.scrollBy({
-      left: direction * scrollAmount,
-      behavior: 'smooth'
-    });
-  }
-</script>
+<h4 class="seguir-leyendo">Seguí leyendo...</h4>
+ 
+<section class="mas-popular">
+    <h2 class="subtitulo-especial mas-popular-titulo">Más Popular</h2>
+    <div class="galeria">
+      <button class="galeria-btn galeria-prev" onclick="scrollGallery(-1)" aria-label="Anterior">←</button>
+      <div id="galeria-scroll" class="galeria-scroll">
+        <div class="galeria-track">
+          <div class="galeria-card">
+            <img src="mp1.webp" alt="Irán" loading="lazy">
+            <div class="galeria-card-texto">Irán alista misiles para posibles represalias contra bases de EE. UU., dicen funcionarios</div>
+          </div>
+          <div class="galeria-card">
+            <img src="mp2.webp" alt="Guerra" loading="lazy">
+            <div class="galeria-card-texto">Sin una salida clara, la guerra entre Israel e Irán podría durar semanas</div>
+          </div>
+          <div class="galeria-card">
+            <img src="mp3.webp" alt="Cristina" loading="lazy">
+            <div class="galeria-card-texto">Cristina Fernández de Kirchner es condenada a prisión en Argentina</div>
+          </div>
+          <div class="galeria-card">
+            <img src="mp4.webp" alt="Colombia" loading="lazy">
+            <div class="galeria-card-texto">Atentado contra un senador colombiano en un acto de campaña</div>
+          </div>
+          <div class="galeria-card">
+            <img src="mp5.webp" alt="Hamas" loading="lazy">
+            <div class="galeria-card-texto">Hamas lanza ataque sorpresivo mientras crecen tensiones regionales</div>
+          </div>
+        </div>
+      </div>
+      <button class="galeria-btn galeria-next" onclick="scrollGallery(1)" aria-label="Siguiente">→</button>
+    </div>
+  </section>
+
   <section class="secciones">
     <h4>Secciones</h4>
     <ul>
-                  <a href="america-latina.html"><li>América Latina</li></a>
+                  <li><a href="america-latina.html">América Latina</a></li>
 
       <li>Estados Unidos</li>
       <li>Mundo</li>
       <li>Más Popular</li>
-      <a href="newsletters.html"><li>Newsletters</li></a>
-      <a href="campania.html"><li>Campaña del mes</li></a>
+      <li><a href="newsletters.html">Newsletters</a></li>
+      <li><a href="campania.html">Campaña del mes</a></li>
       <li>Negocios</li>
       <li>Ciencia y Tecnología</li>
       <li>Cultura</li>
@@ -174,34 +144,20 @@
   </section>
 
 
-  <footer class="footer" style="padding: 20px; background-color: #e6e6e6;">
-    <img src="nw-removebg-preview.png" alt="The New York Times Logo" width="200">
-    <div class="social-icons" id="social-icons" style="text-align: end; color: #000;">
-        <a href="https://www.facebook.com/nytimeses/" style="font-family: 'Raleway', sans-serif; font-weight: 700; text-decoration: none; color: #000;"><i class="bi bi-facebook"></i> New York Times en Español</a>
+  <footer class="footer">
+    <img src="nw-removebg-preview.png" alt="The New York Times Logo" width="200" loading="lazy">
+    <div class="social-icons">
+        <a href="https://www.facebook.com/nytimeses/"><i class="bi bi-facebook"></i> New York Times en Español</a>
     </div>
-    <div class="social-icons" style="text-align: end; color: #000;">
-        <a href="https://www.whatsapp.com/channel/0029VaYKhdv5q08fphYVt40M" style="font-family: 'Raleway', sans-serif; font-weight: 700; text-decoration: none; color: #000;"><i class="bi bi-whatsapp"></i> The New York Times en Español | Canal</a>
+    <div class="social-icons">
+        <a href="https://www.whatsapp.com/channel/0029VaYKhdv5q08fphYVt40M"><i class="bi bi-whatsapp"></i> The New York Times en Español | Canal</a>
     </div>
-    <div class="copy" style="text-align: center; color: #555;">
-        <p style="font-family: 'Raleway', sans-serif; font-weight: 500;">&copy; 2025 The New York Times Company</p>
+    <div class="copy">
+        <p>&copy; 2025 The New York Times Company</p>
     </div>
 </footer>
 
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const abrirMenu = document.querySelector(".abrir-menu");
-      const cerrarMenu = document.querySelector(".cerrar-menu");
-      const menu = document.querySelector(".nav-menu");
   
-      abrirMenu.addEventListener("click", () => {
-        menu.classList.add("active");
-      });
-  
-      cerrarMenu.addEventListener("click", () => {
-        menu.classList.remove("active");
-      });
-    });
-  </script>
-  
+<script src="script.js"></script>
 </body>
 </html>

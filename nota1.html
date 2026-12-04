@@ -12,42 +12,43 @@
     
     <link rel="stylesheet" href="nota.css" />
     
+  <link rel="stylesheet" href="responsive.css" />
 </head>
 
 <body>
     <div style="height: 30px; width: 100%; background-color: #000000;"></div>
 
-    <button class="abrir-menu"><i class="bi bi-list"></i></button>
+    <button class="abrir-menu" aria-label="Abrir menú"><i class="bi bi-list"></i></button>
 
   <nav class="nav-menu subtitulo-especial" id="menu">
-        <button class="cerrar-menu"><i class="bi bi-x-lg"></i></button>
-        <ul class="nav-list">
-            <a href="america-latina.html"><li>América Latina</li></a>
-            <li>Estados Unidos</li>
-            <li>Mundo</li>
-            <li>Más Popular</li>
-            <a href="newsletters.html"><li>Newsletters</li></a>
-            <a href="campaña.html"><li>Campaña del mes</li></a>
-            <li>Negocios</li>
-            <li>Ciencia y Tecnología</li>
-            <li>Cultura</li>
-            <li>Estilo y Deporte</li>
-            <li>Opinión</li>
-        </ul>
-    </nav>
+    <button class="cerrar-menu" aria-label="Cerrar menú"><i class="bi bi-x-lg"></i></button>
+    <ul class="nav-list">
+      <li><a href="america-latina.html">América Latina</a></li>
+      <li><a href="#">Estados Unidos</a></li>
+      <li><a href="#">Mundo</a></li>
+      <li><a href="#">Más Popular</a></li>
+      <li><a href="newsletters.html">Newsletters</a></li>
+      <li><a href="campania.html">Campaña del mes</a></li>
+      <li><a href="#">Negocios</a></li>
+      <li><a href="#">Ciencia y Tecnología</a></li>
+      <li><a href="#">Cultura</a></li>
+      <li><a href="#">Estilo y Deporte</a></li>
+      <li><a href="#">Opinión</a></li>
+    </ul>
+  </nav>
 
     <main>
 
        
             <div class="logo-container">
              <div class="logo-container">
-  <a href="tpny.html" class="titulo-link">
+  <a href="index.html" class="titulo-link">
     <img src="nw-removebg-preview.png" alt="The New York Times" title="Ir a la página principal de The New York Times" style="margin-top: 30px;" />
   </a>  
 </div>
 
             </div>
-<h2 style="font-size: 23px; font-family: var(--font-averia-serif, serif); text-align: left; transform: translateX(65px) translateY(40px); margin-top: 0;">
+<h2 class="nota-seccion">
   América Latina
 </h2>
 
@@ -84,7 +85,7 @@
 
             <p>Además, la expulsión inmediata de migrantes permite a Estados Unidos eludir las obligaciones jurídicas internacionales de ofrecer la oportunidad de pedir asilo a las personas que pueden sufrir condiciones de vida peligrosas en sus países de origen.</p>
 
-            <p>Las expulsiones rápidas también permiten al gobierno evitar otro obstáculo notablemente espinoso con el que se topó Trump durante su primer mandato: según la legislación estadounidense, las autoridades no pueden retener a menores durante **más de 20 días**, estén o no con sus padres. Una gran proporción de los migrantes deportados a Centroamérica hasta ahora han sido familias con niños.</p>
+            <p>Las expulsiones rápidas también permiten al gobierno evitar otro obstáculo notablemente espinoso con el que se topó Trump durante su primer mandato: según la legislación estadounidense, las autoridades no pueden retener a menores durante <strong>más de 20 días</strong>, estén o no con sus padres. Una gran proporción de los migrantes deportados a Centroamérica hasta ahora han sido familias con niños.</p>
 
             <p>Públicamente, los dirigentes de toda Centroamérica —claramente preocupados por la posibilidad de represalias si desafían a Estados Unidos— rechazan la idea de que se les esté forzando a aceptar a estos migrantes.</p>
 
@@ -93,7 +94,7 @@
 
             <h4 class="subtitulo-cuerpo">Costa Rica intenta minimizar la tensión</h4>
 
-            <img src="nota3.jfif" alt="Migrantes en hotel">
+            <img loading="lazy" src="nota3.jfif" alt="Migrantes en hotel">
             <p class="pie-foto">Deportados, principalmente de Asia y Medio Oriente, retenidos en un hotel tras ser trasladados en avión desde Estados Unidos a Panamá a principios de este mes. Federico Rios para The New York Times</p>
 
             <p>Costa Rica, por su parte, ha intentado restar importancia a su decisión de acoger a personas de países lejanos. Los funcionarios afirman que se trata de una petición única del gobierno estadounidense que afecta a un número pequeño de personas. En una conferencia de prensa realizada la semana pasada, restaron importancia al vuelo de los deportados, agrupando a los recién llegados con otros migrantes que han empezado a desplazarse al sur a medida que Estados Unidos y México endurecen la frontera.</p>
@@ -110,7 +111,7 @@
 
             <p>“No hay quid pro quo ni amenazas”, dijo en una entrevista Carlos Ruiz-Hernández, vicecanciller de Panamá. Añadió que la negociación con la administración sobre el canal de Panamá —que Trump ha afirmado que está bajo control chino— está “compartimentada” del acuerdo para acoger a los migrantes deportados por Estados Unidos.</p>
 
-            <img src="nota4.jfif" alt="Negociaciones sobre el canal de Panamá">
+            <img loading="lazy" src="nota4.jfif" alt="Negociaciones sobre el canal de Panamá">
             <p class="pie-foto">Funcionarios panameños afirman que las negociaciones con el gobierno de Trump sobre el canal de Panamá están “compartimentadas” de su acuerdo para acoger a migrantes deportados. Alejandro Cegarra para The New York Times</p>
             <h4 class="subtitulo-cuerpo">Funcionarios de Panamá niegan presiones</h4>
 
@@ -140,63 +141,53 @@
         </section>
 
         <div class="autor">
-            <img src="annie.png" alt="Foto de Annie Correal" class="autor-foto">
-            <a href="https://www.nytimes.com/by/annie-correal"><li>Por Annie Correal Read in English</li></a>
+            <img loading="lazy" src="annie.png" alt="Foto de Annie Correal" class="autor-foto">
+            <a class="autor-nombre" href="https://www.nytimes.com/by/annie-correal">Por Annie Correal Read in English</a>
         </div>
 
         <h4 class="titulo-secundario">Segui leyendo...</h4>
 
-        <section style="margin-top: 40px; background-color: #000000; padding: 30px 0;">
-            <h2 style="color: white; text-align: left; padding-left: 60px; margin-bottom: 20px;">Más Popular</h2>
-            <div style="position: relative; width: 100%; overflow: hidden;">
-                <button onclick="scrollGallery(-1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); z-index: 2; background: rgba(0,0,0,0.5); color: white; border: none; font-size: 24px; padding: 10px; cursor: pointer;">←</button>
-                <div id="galeria-scroll" style="overflow-x: auto; scroll-behavior: smooth; padding: 0 60px;">
-                    <div style="display: flex; gap: 16px; width: max-content;">
-                        <div style="position: relative; width: 320px; height: 200px; flex-shrink: 0;">
-                            <img src="mp1.webp" alt="Irán" style="width: 100%; height: 100%; object-fit: cover; border-radius: 6px;" />
-                            <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 12px; background: rgba(0,0,0,0.6); color: white; font-size: 15px; border-bottom-left-radius: 6px; border-bottom-right-radius: 6px;">
-                                Irán alista misiles para posibles represalias contra bases de EE. UU., dicen funcionarios
-                            </div>
-                        </div>
-                        <div style="position: relative; width: 320px; height: 200px; flex-shrink: 0;">
-                            <img src="mp2.webp" alt="Guerra" style="width: 100%; height: 100%; object-fit: cover; border-radius: 6px;" />
-                            <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 12px; background: rgba(0,0,0,0.6); color: white; font-size: 15px; border-bottom-left-radius: 6px; border-bottom-right-radius: 6px;">
-                                Sin una salida clara, la guerra entre Israel e Irán podría durar semanas
-                            </div>
-                        </div>
-                        <div style="position: relative; width: 320px; height: 200px; flex-shrink: 0;">
-                            <img src="mp3.webp" alt="Cristina" style="width: 100%; height: 100%; object-fit: cover; border-radius: 6px;" />
-                            <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 12px; background: rgba(0,0,0,0.6); color: white; font-size: 15px; border-bottom-left-radius: 6px; border-bottom-right-radius: 6px;">
-                                Cristina Fernández de Kirchner es condenada a prisión en Argentina
-                            </div>
-                        </div>
-                        <div style="position: relative; width: 320px; height: 200px; flex-shrink: 0;">
-                            <img src="mp4.webp" alt="Colombia" style="width: 100%; height: 100%; object-fit: cover; border-radius: 6px;" />
-                            <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 12px; background: rgba(0,0,0,0.6); color: white; font-size: 15px; border-bottom-left-radius: 6px; border-bottom-right-radius: 6px;">
-                                Atentado contra un senador colombiano en un acto de campaña
-                            </div>
-                        </div>
-                        <div style="position: relative; width: 320px; height: 200px; flex-shrink: 0;">
-                            <img src="mp5.webp" alt="Hamas" style="width: 100%; height: 100%; object-fit: cover; border-radius: 6px;" />
-                            <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 12px; background: rgba(0,0,0,0.6); color: white; font-size: 15px; border-bottom-left-radius: 6px; border-bottom-right-radius: 6px;">
-                                Hamas lanza ataque sorpresivo mientras crecen tensiones regionales
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <button onclick="scrollGallery(1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); z-index: 2; background: rgba(0,0,0,0.5); color: white; border: none; font-size: 24px; padding: 10px; cursor: pointer;">→</button>
-            </div>
-        </section>
+        <section class="mas-popular mas-popular--nota">
+    <h2 class="mas-popular-titulo">Más Popular</h2>
+    <div class="galeria">
+      <button class="galeria-btn galeria-prev" onclick="scrollGallery(-1)" aria-label="Anterior">←</button>
+      <div id="galeria-scroll" class="galeria-scroll">
+        <div class="galeria-track">
+          <div class="galeria-card galeria-card--overlay">
+            <img src="mp1.webp" alt="Irán" loading="lazy">
+            <div class="galeria-card-texto">Irán alista misiles para posibles represalias contra bases de EE. UU., dicen funcionarios</div>
+          </div>
+          <div class="galeria-card galeria-card--overlay">
+            <img src="mp2.webp" alt="Guerra" loading="lazy">
+            <div class="galeria-card-texto">Sin una salida clara, la guerra entre Israel e Irán podría durar semanas</div>
+          </div>
+          <div class="galeria-card galeria-card--overlay">
+            <img src="mp3.webp" alt="Cristina" loading="lazy">
+            <div class="galeria-card-texto">Cristina Fernández de Kirchner es condenada a prisión en Argentina</div>
+          </div>
+          <div class="galeria-card galeria-card--overlay">
+            <img src="mp4.webp" alt="Colombia" loading="lazy">
+            <div class="galeria-card-texto">Atentado contra un senador colombiano en un acto de campaña</div>
+          </div>
+          <div class="galeria-card galeria-card--overlay">
+            <img src="mp5.webp" alt="Hamas" loading="lazy">
+            <div class="galeria-card-texto">Hamas lanza ataque sorpresivo mientras crecen tensiones regionales</div>
+          </div>
+        </div>
+      </div>
+      <button class="galeria-btn galeria-next" onclick="scrollGallery(1)" aria-label="Siguiente">→</button>
+    </div>
+  </section>
 
         <section class="secciones">
             <h4>Secciones</h4>
             <ul>
-                <a href="america-latina.html"><li>América Latina</li></a>
+                <li><a href="america-latina.html">América Latina</a></li>
                 <li>Estados Unidos</li>
                 <li>Mundo</li>
                 <li>Más Popular</li>
-                <a href="newsletters.html"><li>Newsletters</li></a>
-                <a href="campaña.html"><li>Campaña del mes</li></a>
+                <li><a href="newsletters.html">Newsletters</a></li>
+                <li><a href="campania.html">Campaña del mes</a></li>
                 <li>Negocios</li>
                 <li>Ciencia y Tecnología</li>
                 <li>Cultura</li>
@@ -205,47 +196,19 @@
             </ul>
         </section>
     </main>
-    <footer class="footer" style="padding: 20px; background-color: #e6e6e6;">
-        <img src="nw-removebg-preview.png" alt="The New York Times Logo" width="200">
-        <div class="social-icons" id="social-icons" style="text-align: end; color: #000;">
-            <a href="https://www.facebook.com/nytimeses/" style="font-family: 'Raleway', sans-serif; font-weight: 700; text-decoration: none; color: #000;"><i class="bi bi-facebook"></i> New York Times en Español</a>
-        </div>
-        <div class="social-icons" style="text-align: end; color: #000;">
-            <a href="https://www.whatsapp.com/channel/0029VaYKhdv5q08fphYVt40M" style="font-family: 'Raleway', sans-serif; font-weight: 700; text-decoration: none; color: #000;"><i class="bi bi-whatsapp"></i> The New York Times en Español | Canal</a>
-        </div>
-        <div class="copy" style="text-align: center; color: #555;">
-            <p style="font-family: 'Raleway'; font-weight: 500;">&copy; 2025 The New York Times Company</p>
-        </div>
-    </footer>
-  
-       
+    <footer class="footer">
+    <img src="nw-removebg-preview.png" alt="The New York Times Logo" width="200" loading="lazy">
+    <div class="social-icons">
+        <a href="https://www.facebook.com/nytimeses/"><i class="bi bi-facebook"></i> New York Times en Español</a>
     </div>
-  </section>
+    <div class="social-icons">
+        <a href="https://www.whatsapp.com/channel/0029VaYKhdv5q08fphYVt40M"><i class="bi bi-whatsapp"></i> The New York Times en Español | Canal</a>
+    </div>
+    <div class="copy">
+        <p>&copy; 2025 The New York Times Company</p>
+    </div>
+</footer>
 
-
-<script>
-  function scrollGallery(direction) {
-    const gallery = document.getElementById('galeria-scroll');
-    const scrollAmount = gallery.offsetWidth * 0.6;
-    gallery.scrollBy({
-      left: direction * scrollAmount,
-      behavior: 'smooth'
-    });
-  }
-
-        document.addEventListener("DOMContentLoaded", () => {
-            const abrirMenu = document.querySelector(".abrir-menu");
-            const cerrarMenu = document.querySelector(".cerrar-menu");
-            const menu = document.querySelector(".nav-menu");
-
-            abrirMenu.addEventListener("click", () => {
-                menu.classList.add("active");
-            });
-
-            cerrarMenu.addEventListener("click", () => {
-                menu.classList.remove("active");
-            });
-        });
-    </script>
+<script src="script.js"></script>
 </body>
 </html>

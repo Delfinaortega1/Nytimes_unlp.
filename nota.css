@@ -321,3 +321,23 @@ footer a:hover, .footer a:hover {
 .subtitulo-especial {
     font-family: 'Averia Serif Libre', serif;
   }
+
+/* Sección arriba del título ("América Latina") — antes era un estilo inline con translateX,
+   que hacía que la página se pudiera mover de costado */
+.nota-seccion {
+    font-size: 23px;
+    font-family: var(--font-averia-serif, serif);
+    text-align: left;
+    margin-top: 0;
+    padding-left: 65px;
+    box-sizing: border-box;
+    transform: translateY(40px);
+}
+
+.autor-nombre {
+    text-decoration: none;
+}
+
+.autor-nombre:hover {
+    text-decoration: underline;
+}

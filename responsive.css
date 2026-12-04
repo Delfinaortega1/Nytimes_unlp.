@@ -1,0 +1,744 @@
+/* =========================================================
+   responsive.css
+   Se carga en TODAS las páginas, después de su CSS propio.
+   1) Componentes que se repiten en varias páginas
+      (menú, galería "Más Popular", footer, secciones)
+   2) Media queries para tablet y celular
+   ========================================================= */
+
+img {
+  max-width: 100%;
+}
+
+/* ---------- Menú lateral ---------- */
+.nav-menu {
+  box-sizing: border-box;
+  overflow-y: auto;
+  max-width: 85vw;
+}
+
+.nav-list a {
+  color: #000;
+  text-decoration: underline;
+  text-decoration-color: #000;
+}
+
+/* Fondo oscuro detrás del menú (lo crea script.js) */
+.menu-fondo {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 998;
+}
+
+.menu-fondo.active {
+  display: block;
+}
+
+body.menu-abierto {
+  overflow: hidden;
+}
+
+/* ---------- Galería "Más Popular" ---------- */
+.mas-popular {
+  margin: 100px 0 0;
+  background-color: #000000;
+  padding: 30px 0;
+}
+
+.mas-popular-titulo {
+  color: white;
+  margin: 0 20px 20px 50px;
+}
+
+.galeria {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.galeria-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.galeria-prev { left: 10px; }
+.galeria-next { right: 10px; }
+
+.galeria-scroll {
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 0 60px;
+}
+
+.galeria-track {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+}
+
+.galeria-card {
+  width: 320px;
+  flex-shrink: 0;
+  background-color: #111;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.galeria-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.galeria-card-texto {
+  padding: 12px;
+  color: white;
+  font-size: 15px;
+}
+
+/* Variante de la nota: el texto va encima de la foto */
+.mas-popular--nota {
+  margin-top: 40px;
+}
+
+.mas-popular--nota .mas-popular-titulo {
+  text-align: left;
+  margin: 0.83em 0 20px 0;
+  padding-left: 60px;
+}
+
+.galeria-card--overlay {
+  position: relative;
+  height: 200px;
+  background: none;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.galeria-card--overlay img {
+  height: 100%;
+  border-radius: 6px;
+}
+
+.galeria-card--overlay .galeria-card-texto {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6);
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+
+/* ---------- Lista "Secciones" ---------- */
+.secciones a {
+  color: inherit;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 20px;
+  background-color: #e6e6e6;
+}
+
+.footer .social-icons {
+  text-align: end;
+  color: #000;
+}
+
+.footer .social-icons a {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+  color: #000;
+}
+
+.footer .copy {
+  text-align: center;
+  color: #555;
+}
+
+.footer .copy p {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   PANTALLAS MEDIANAS (hasta 1100px)
+   ========================================================= */
+@media (max-width: 1100px) {
+  /* Inicio: las newsletters no entran centradas, que arranquen desde la izquierda */
+  .newsletter-fila {
+    justify-content: flex-start;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+
+/* =========================================================
+   TABLET (hasta 900px)
+   ========================================================= */
+@media (max-width: 900px) {
+
+  /* ----- Inicio ----- */
+  .portada {
+    flex-direction: column;
+  }
+
+  .portada-lateral {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .portada-lateral .nota-media img {
+    height: 180px;
+  }
+
+  .ultimas-noticias .noticia-item {
+    flex-basis: calc(50% - 4px);
+  }
+
+  /* ----- América Latina ----- */
+  .al-portada {
+    flex-direction: column;
+  }
+
+  .al-principal,
+  .al-grilla {
+    width: 100%;
+  }
+
+  .al-principal-img {
+    width: 100%;
+    height: 340px;
+  }
+
+  .al-grilla {
+    margin-top: 24px;
+  }
+
+  .al-card-media img {
+    height: 200px;
+  }
+
+  .region-grid,
+  .content-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ----- Campaña ----- */
+  .notas-contenedor {
+    gap: 24px;
+    padding: 0 20px;
+  }
+
+  .nota-card {
+    width: calc(50% - 12px);
+  }
+
+  .notas-titulo {
+    padding-left: 20px;
+  }
+
+  /* ----- Nota ----- */
+  .nota {
+    padding: 0 30px;
+  }
+}
+
+
+/* =========================================================
+   CELULAR (hasta 600px)
+   ========================================================= */
+@media (max-width: 600px) {
+
+  /* ----- Comunes ----- */
+  .titulo-link img {
+    height: auto;
+    width: min(300px, 60vw);
+  }
+
+  .titulo-link:hover img {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .mas-popular {
+    margin: 48px 0 0;
+    padding: 24px 0;
+  }
+
+  .mas-popular-titulo,
+  .mas-popular--nota .mas-popular-titulo {
+    margin-left: 16px;
+    padding-left: 0;
+    font-size: 22px;
+  }
+
+  /* En el celular la galería se desliza con el dedo, sin flechas */
+  .galeria-btn {
+    display: none;
+  }
+
+  .galeria-scroll {
+    padding: 0 16px;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0 16px;
+  }
+
+  .galeria-card {
+    width: 78vw;
+    max-width: 320px;
+    scroll-snap-align: start;
+  }
+
+  .galeria-card img {
+    height: 170px;
+  }
+
+  .galeria-card--overlay {
+    height: 200px;
+  }
+
+  .galeria-card--overlay img {
+    height: 100%;
+  }
+
+  .secciones {
+    padding: 16px;
+    margin: 40px 0;
+  }
+
+  .secciones h4 {
+    margin-top: 0;
+  }
+
+  .secciones ul {
+    font-size: 1rem;
+    gap: 10px 18px;
+  }
+
+  .seguir-leyendo {
+    padding: 0 16px;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .footer img {
+    width: 160px;
+    height: auto;
+    display: block;
+    margin: 0 auto 12px;
+  }
+
+  .footer .social-icons {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  /* ----- Inicio ----- */
+  .cabecera-inicio {
+    padding: 8px 4px;
+  }
+
+  .cabecera-inicio .abrir-menu {
+    margin: 8px;
+  }
+
+  .logo-inicio {
+    width: min(260px, 58vw);
+    height: auto;
+    margin-top: 0;
+    min-width: 0;
+  }
+
+  .icono-usuario {
+    margin-right: 12px;
+  }
+
+  .fecha-portada {
+    transform: none;
+    padding: 0 16px;
+    margin: 12px 0 0;
+    font-size: 16px;
+  }
+
+  .portada {
+    padding: 16px;
+    gap: 28px;
+  }
+
+  .portada h3 {
+    font-size: 19px;
+  }
+
+  .portada p br {
+    display: none;
+  }
+
+  .seccion-campania {
+    margin-top: 48px;
+  }
+
+  .portada-principal .nota-media img {
+    height: 230px;
+  }
+
+  .portada-lateral {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .portada-lateral .nota-media img {
+    height: 200px;
+  }
+
+  .ultimas-titulo {
+    padding: 0 16px;
+    width: auto;
+  }
+
+  .ultimas-grid {
+    padding: 0 16px;
+  }
+
+  .ultimas-noticias .noticia-item img {
+    height: 200px;
+  }
+
+  .ultimas-noticias .categoria {
+    padding: 6px 8px;
+    font-size: 15px;
+  }
+
+  .ultimas-noticias .descripcion {
+    font-size: 13px;
+    padding: 10px 8px;
+  }
+
+  .campania-banner {
+    height: 190px;
+  }
+
+  .campania-titulo,
+  .campania-bajada {
+    width: calc(100% - 32px);
+  }
+
+  .newsletter-titulo {
+    margin-left: 16px;
+  }
+
+  .newsletter-fila {
+    padding: 0 16px 1rem;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0 16px;
+  }
+
+  .newsletter-item {
+    flex: 0 0 72vw;
+    scroll-snap-align: start;
+  }
+
+  /* ----- América Latina ----- */
+  .encabezado {
+    margin: 32px auto 12px;
+  }
+
+  .encabezado h2 {
+    font-size: 28px;
+  }
+
+  .al-contenedor {
+    width: calc(100% - 32px);
+    padding: 0 16px;
+  }
+
+  .al-principal-img {
+    height: 230px;
+  }
+
+  .main-article-title {
+    font-size: 20px;
+  }
+
+  .al-grilla {
+    gap: 16px 10px;
+  }
+
+  .al-card-media img {
+    height: 140px;
+  }
+
+  .al-card .mid-section-strong {
+    font-size: 14px;
+  }
+
+  .al-card .overlay-card-link {
+    right: 6px;
+    bottom: 6px;
+    font-size: 12px;
+    padding: 3px 7px;
+  }
+
+  .al-seccion,
+  .section-container.voces-seccion {
+    margin-top: 48px;
+  }
+
+  .clave-semana-encabezado {
+    width: calc(100% - 32px);
+  }
+
+  /* Tarjetas "En la región": foto chica a la izquierda y texto a la derecha */
+  .region-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .region-card {
+    flex-direction: row;
+  }
+
+  .region-card-image {
+    width: 120px;
+    height: auto;
+    min-height: 120px;
+    flex-shrink: 0;
+    align-self: stretch;
+  }
+
+  .region-card-title .country-name {
+    font-size: 17px;
+  }
+
+  .region-card-title .article-title {
+    font-size: 15px;
+  }
+
+  /* Clave de la semana: el bloque crece con el texto */
+  .clave-semana {
+    width: calc(100% - 32px);
+    height: auto;
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+
+  .clave-semana-img {
+    position: absolute;
+    inset: 0;
+  }
+
+  .clave-semana-sombra {
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+
+  .clave-semana-texto {
+    position: relative;
+    bottom: auto;
+    padding: 20px 16px;
+  }
+
+  .clave-semana-texto br {
+    display: none;
+  }
+
+  .clave-semana-title {
+    display: block;
+    font-size: 20px;
+  }
+
+  .clave-semana-paragraph {
+    display: block;
+    font-size: 15px;
+  }
+
+  .clave-semana-link {
+    position: static;
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 15px;
+  }
+
+  .section-container.deporte-margen,
+  .section-container.cultura-margen,
+  .section-container.voces-margen {
+    padding: 0 16px;
+  }
+
+  .content-grid {
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .overlay-card-image-container {
+    height: 170px;
+  }
+
+  .overlay-card-content {
+    left: 6px;
+    right: 6px;
+    bottom: 6px;
+  }
+
+  .overlay-text-box {
+    padding: 6px 8px;
+  }
+
+  .overlay-card-title {
+    font-size: 13px;
+  }
+
+  .voces-pais {
+    font-size: 15px;
+    padding: 6px 0;
+  }
+
+  /* ----- Campaña del mes ----- */
+  .notas-vinculadas {
+    padding: 32px 0;
+  }
+
+  .notas-titulo {
+    padding-left: 16px;
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .notas-contenedor {
+    gap: 20px;
+    padding: 0 16px;
+  }
+
+  .nota-card {
+    width: 100%;
+  }
+
+  .nota-imagen {
+    height: 180px;
+  }
+
+  .campania {
+    padding: 0 16px;
+  }
+
+  .campania p {
+    font-size: 1rem;
+  }
+
+  /* ----- Newsletters ----- */
+  .newsletters {
+    padding: 1rem;
+  }
+
+  .newsletters .cards-container {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .modal {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .modal-content {
+    width: calc(100% - 24px);
+    padding: 16px;
+    box-sizing: border-box;
+  }
+
+  .newsletter-card {
+    padding: 8px 4px;
+    box-shadow: none;
+  }
+
+  .newsletter-card .card-title {
+    font-size: 21px;
+    padding-right: 28px;
+  }
+
+  .newsletter-card input[type="email"],
+  .newsletter-card button {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 16px; /* 16px evita que el iPhone haga zoom al escribir */
+  }
+
+  /* ----- Nota ----- */
+  .nota-seccion {
+    transform: none;
+    padding-left: 16px;
+    margin-top: 20px;
+    font-size: 20px;
+  }
+
+  .nota {
+    padding: 0 16px;
+  }
+
+  .nota-titulo-principal {
+    font-size: 1.6rem;
+  }
+
+  .nota-bajada-principal {
+    font-size: 1.05rem;
+  }
+
+  .subtitulo-cuerpo {
+    font-size: 1.25rem;
+    margin-top: 30px;
+  }
+
+  .nota img {
+    max-height: 240px;
+  }
+
+  .autor {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+
+  .titulo-secundario {
+    margin: 48px 16px -10px;
+  }
+}
+
+
+/* =========================================================
+   CELULARES MUY ANGOSTOS (hasta 380px)
+   ========================================================= */
+@media (max-width: 380px) {
+  .ultimas-noticias .noticia-item {
+    flex-basis: 100%;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .overlay-card-image-container {
+    height: 190px;
+  }
+
+  .overlay-card-title {
+    font-size: 15px;
+  }
+}
