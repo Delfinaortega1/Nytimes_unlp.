@@ -1,0 +1,323 @@
+
+
+body {
+    
+    font-family: 'Raleway', sans-serif;
+    color: #000000;
+    margin: 0 auto; 
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.barra-superior {
+    height: 30px;
+    width: 100vw; 
+    background-color:#000000;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+ 
+ .abrir-menu {
+            position: absolute;
+            top: 30px;
+            left: 10px;
+            font-size: 1.8rem;
+            background: none;
+            border: none;
+            color: #333;
+            cursor: pointer;
+            margin: 16px;
+        }
+
+        .nav-menu {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 250px;
+            background-color: #ffffff;
+            padding: 20px;
+            display: none;
+            flex-direction: column;
+            z-index: 1001;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.3);
+        }
+
+        .nav-menu.active {
+            display: flex;
+        }
+
+        .cerrar-menu {
+            font-size: 1.6rem;
+            background: none;
+            border: none;
+            color: #333;
+            cursor: pointer;
+            align-self: flex-start;
+            margin-bottom: 10px;
+        }
+
+        .nav-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        .nav-list li {
+            margin: 15px 0;
+            font-size: 1rem;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .nav-list li:hover {
+            color:#575757;}
+
+        header h1 {
+            font-size: 24px;
+            margin: 0;
+            color: #000000;
+        }
+
+.encabezado {
+    text-align: center;
+    margin: 80px auto 20px auto;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0px;
+}
+
+.titulo-link img {
+    height: 80px;
+    display: block;
+    transform-origin: center center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.titulo-link:hover img {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.encabezado h2 {
+    font-size: 28px;
+    color: #000;
+    margin-top: -10px;
+    margin-left: 23px;
+    text-align: left;
+    font-weight: normal;
+    font-family: 'Raleway'; 
+}
+
+.titulo-link {
+    text-decoration: none;
+    color: #000000;
+}
+
+.titulo-link:hover {
+    text-decoration: underline;
+}
+
+.nota {
+    max-width: 2000px; 
+    margin: 10px auto;
+    padding: 0 60px; 
+}
+
+.nota-titulo-principal {
+    font-family: 'Raleway', sans-serif;
+    font-size: 2.2rem;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #000;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.nota-bajada-principal {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #000000;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.nota img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    max-height: 300px;
+    object-fit: cover;
+}
+
+.tiempo-lectura {
+  font-size: 0.8rem !important;
+  color: #757575 !important;
+  margin-bottom: 10px;
+  font-family: 'Raleway', sans-serif;
+}
+
+.pie-foto {
+  font-size: 0.75rem !important;
+  color: #757575 !important;
+  font-style: italic;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  font-family: 'Raleway', sans-serif;
+}
+.subtitulo-cuerpo {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #000;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+.nota p {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.titulo-secundario {
+    margin: 70px 0 -30px 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #000;
+}
+
+.cards-container {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+  }
+  
+  .card {
+    min-width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+  }
+  
+  .card p {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+
+.secciones {
+    margin: 60px 0;
+    padding: 20px 60px; 
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+}
+
+.secciones ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    justify-content: center;
+}
+
+.secciones ul li {
+    cursor: pointer;
+   
+}
+.secciones ul li {
+    cursor: pointer;
+    text-decoration: none; 
+    color: #333; /
+}
+
+.secciones ul li:hover {
+    text-decoration: underline; 
+    color: #000; 
+}
+footer a, .footer a {
+    color: #000 !important;
+    text-decoration: none;
+}
+footer a:hover, .footer a:hover {
+    color: #575757 !important;
+    text-decoration: underline;
+}
+
+.social-icons {
+    text-align: end;
+}
+.social-icons a {
+    color: #000;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+    font-family: 'Raleway', sans-serif;
+}
+
+.footer p {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #777;
+}
+
+.card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-sub {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 0.5rem;
+}
+
+.autor {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.autor-foto {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.autor-nombre {
+    font-size: 0.95rem;
+    color: #000000; 
+    cursor: pointer
+}
+.nota {
+    padding-top: 20px;
+}
+.subtitulo-especial {
+    font-family: 'Averia Serif Libre', serif;
+  }

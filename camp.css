@@ -1,0 +1,493 @@
+body {
+    font-family: 'Raleway', sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    max-width: 1200px;
+    margin: auto;
+  }
+  :root {
+    --font-averia-serif: 'Averia Serif Libre', serif;
+    --font-raleway: 'Raleway', sans-serif;
+  }
+
+  h1 { 
+    text-align: center; 
+    color: #443FD3;
+}
+
+.abrir-menu {
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: #333;
+  cursor: pointer;
+  margin: 16px;
+}
+
+.nav-menu {
+  font-family: 'Averia Serif Libre', serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 250px;
+  background-color: #ffffff;
+  padding: 20px;
+  display: none;
+  flex-direction: column;
+  z-index: 999;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.3);
+}
+
+.nav-menu.active {
+  display: flex;
+}
+
+.cerrar-menu {
+  font-size: 1.6rem;
+  background: none;
+  border: none;
+  color: #333;
+  cursor: pointer;
+  align-self: flex-start;
+  margin-bottom: 20px;
+}
+.encabezado {
+      text-align: center;
+      margin: 40px auto 20px auto;
+    }
+
+    .encabezado h1 {
+      font-size: 40px;
+      color: #4A3AFF;
+      margin: 0;
+    }
+
+    .encabezado h2 {
+      font-size: 40px;
+      color: #000;
+      margin-top: 10px;
+      font-weight: normal;
+      font-family: var(--font-averia-serif); 
+  }
+
+    .titulo-link {
+      text-decoration: none;
+      color: #4A3AFF;
+    }
+    .logo-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 80px;
+      margin-bottom: 0px;
+  }
+
+  .titulo-link img {
+      height: 80px;
+      display: block;
+      transform-origin: center center;
+      transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  }
+
+  .titulo-link:hover img {
+      transform: scale(1.05);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+    .titulo-link:hover {
+      text-decoration: underline;
+    }
+
+    .encabezado h2 {
+      font-size: 23px;
+      color: #000;
+      margin: 4px 0 0 0;
+      font-weight: normal;
+    }
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.nav-list li {
+  margin: 15px 0;
+  font-size: 1rem;
+  color: #333;
+  cursor: pointer;
+}
+
+.nav-list li:hover {
+  color: #443FD3;
+}
+
+  h2 {
+    text-align: center;
+  }
+  header {
+    text-align: center;
+    padding: 30px 0 10px 0;
+  }
+  
+  header h1 {
+    font-size: 24px;
+    margin: 0;
+    color: #0c3c78;
+  }
+  
+  header h2 {
+    font-size: 18px;
+    margin: 5px 0 20px 0;
+  }
+  
+  .campania {
+    padding: 0 20px;
+  }
+  
+  .campania h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .campania img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    margin-bottom: 20px;
+  }
+  
+  .campania p {
+    line-height: 1.5;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+  }
+  
+  .campania h4 {
+    font-size: 1.1rem;
+    margin: 30px 0 10px 0;
+    color: #000000;
+  }
+  
+  .mas-popular {
+    margin: 50px 20px;
+  }
+  .h2 {
+    margin-left: 50px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .cards-container {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+  }
+  
+  .card {
+    min-width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+  }
+  
+  .card p {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+  
+  .secciones {
+    margin: 60px 0;
+    padding: 20px 0;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+  }
+  
+  .secciones ul {
+    background-color: #ccc;
+    padding: 50px;
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 1.3rem;
+    justify-content: center;
+  }
+  
+  .secciones ul li {
+    cursor: pointer;
+  }
+  
+  .footer {
+    background-color: #e6e6e6;
+    padding: 1rem;
+    text-align: left;
+    margin-top: 3rem;
+  }
+  
+  .footer .brand {
+    font-weight: bold;
+    color: #4a46b0;
+    margin-bottom: 1rem;
+  }
+  
+  .footer-logo {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 0 0px 20px;
+  }
+  
+  
+  .footer .links {
+    margin-bottom: 1rem;
+  }
+  
+  .footer .links a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    margin-bottom: 0.7rem;
+    font-size: 0.9rem;
+  }
+  
+  .footer h5 {
+    text-align: left;
+    font-size: 20px;
+    margin-bottom: 0.7rem;
+    color: #000000;
+  }
+  .social-icons  {
+    text-align: end;
+    
+    }
+  .footer p {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #777;
+  }
+  
+  .newsletters {
+    text-align: left;
+    padding: 2rem;
+  }
+  
+  .subtitle {
+    font-size: 1.5rem;
+    color: #000000;
+    margin-bottom: 1rem;
+  }
+  
+  .description {
+    font-size: 1rem;
+    max-width: 800px;
+    margin: 0 auto 2rem auto;
+    line-height: 1.5;
+  }
+  
+  .cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1rem;
+    background-color: #fff;
+    text-align: center;
+  }
+  
+  .card img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 0.8rem;
+  }
+  
+  .card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .card-sub {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 0.5rem;
+  }
+  
+  .card p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+  
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 99;
+    padding-top: 100px;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5);
+  }
+  .modal-content {
+    background-color: #fff;
+    margin: auto;
+    padding: 30px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 480px;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  }
+  .cerrar-modal {
+    color: #333;
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .cerrar-modal:hover {
+    color: #666;
+  }
+
+.notas-vinculadas {
+  padding: 50px 0;
+  background-color: #ffffff;
+}
+
+.notas-titulo {
+  text-align: left;
+  padding-left: 60px;
+  margin-bottom: 35px;
+  font-size: 28px;
+  color: #222;
+}
+
+.notas-contenedor {
+  display: flex;
+  justify-content: flex-start;
+  gap: 200px;
+  flex-wrap: wrap;
+  padding: 0 60px;
+}
+
+.nota-card {
+  width: 400px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease;
+}
+
+.nota-card:hover {
+  transform: translateY(-5px);
+}
+
+.nota-imagen {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.nota-contenido {
+  padding: 20px;
+}
+
+.nota-contenido h4 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  color: #222;
+}
+
+.nota-contenido p {
+  margin: 0;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.newsletter-card {
+  max-width: 500px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+.newsletter-card .card-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.newsletter-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.newsletter-card p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.newsletter-card .form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.newsletter-card label {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.newsletter-card input[type="email"] {
+  padding: 12px 16px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  font-size: 14px;
+  outline: none;
+}
+
+.newsletter-card button {
+  background-color: #000000;
+  width: 200px;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-card button:hover {
+  background-color: #000000;
+}
+.subtitulo-especial {
+    font-family: 'Averia Serif Libre', serif;
+  }
+  

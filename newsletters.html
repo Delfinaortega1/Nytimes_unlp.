@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The New York Times</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="camp.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;700&display=swap" rel="stylesheet">
+</head>
+
+<body style="overflow-x: hidden;">
+
+  <div style="height: 30px; width: 100%; background-color: #000000;"></div>
+
+  <button class="abrir-menu"><i class="bi bi-list"></i></button>
+
+  <nav class="nav-menu" id="menu">
+    <button class="cerrar-menu"><i class="bi bi-x-lg"></i></button>
+    <ul class="nav-list">
+      <a href="america-latina.html"><li>América Latina</li></a>
+      <li>Estados Unidos</li>
+      <li>Mundo</li>
+      <li>Más Popular</li>
+      <a href="newsletters.html"><li>Newsletters</li></a>
+      <a href="campania.html"><li>Campaña del mes</li></a>
+      <li>Negocios</li>
+      <li>Ciencia y Tecnología</li>
+      <li>Cultura</li>
+      <li>Estilo y Deporte</li>
+      <li>Opinión</li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="encabezado">
+      <div class="logo-container">
+          <a href="index.html" class="titulo-link">
+              <img src="nw-removebg-preview.png" alt="The New York Times" title="Ir a la página principal de The New York Times" />
+          </a>
+      </div>
+      <h2>Newslletters</h2>
+    </div>
+
+    <section class="newsletters">
+      <p class="description">
+        Información, interpretación y curaduría para ampliar tu punto de vista. Seleccioná las newsletters, ingresá tu dirección de e-mail y recibilas gratis en tu casilla de correo
+      </p>
+
+      <div class="cards-container">
+        <div class="card" data-id="gps">
+          <img src="nl1.gif" alt="GPS">
+          <h3>GPS am</h3>
+          <p class="card-sub">De Lunes a Viernes a partir de las 8am</p>
+          <p>En 5 minutos, toda la información que necesitás para arrancar tu día.</p>
+        </div>
+
+        <div class="card" data-id="radar">
+          <img src="nl2.jpg" alt="Radar">
+          <h3>Radar cultural</h3>
+          <p class="card-sub">Todos los Jueves a las 18pm</p>
+          <p>Lo mejor para leer, ver y escuchar este finde.</p>
+        </div>
+
+        <div class="card" data-id="zoom">
+          <img src="nl3.jpg" alt="Zoom">
+          <h3>Zoom Latinoamérica</h3>
+          <p class="card-sub">Todos los Miércoles a las 10am</p>
+          <p>Análisis regional sobre política, economía o sociedad.</p>
+        </div>
+
+        <div class="card" data-id="equilibrio">
+          <img src="nl4.webp" alt="Equilibrio">
+          <h3>Equilibrio</h3>
+          <p class="card-sub">Martes y Jueves a las 9am</p>
+          <p>Recetas, hábitos productivos, vida cotidiana.</p>
+        </div>
+      </div>
+    </section>
+
+
+
+  </main>
+
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="cerrar-modal">&times;</span>
+      <div id="modal-texto"></div>
+    </div>
+  </div>
+
+  <h4>Segui leyendo..</h4>
+ 
+  <section style="margin-top: 100px; background-color: #000000; padding: 30px 0;">
+    <h2 class="subtitulo-especial" style="color: white; width: calc(100% - 40px); margin: 0 auto 20px auto; margin-left: 50px;">Más Popular</h2>
+        
+          <div style="position: relative; width: 100%; overflow: hidden;">
+        
+            <button onclick="scrollGallery(-1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); z-index: 2; background: rgba(0,0,0,0.5); color: white; border: none; font-size: 24px; padding: 10px; cursor: pointer;">←</button>
+        
+            <div id="galeria-scroll" style="overflow-x: auto; scroll-behavior: smooth; padding: 0 60px;">
+              <div style="display: flex; gap: 16px; width: max-content;">
+        
+                <div style="width: 320px; flex-shrink: 0; background-color: #111; border-radius: 6px; overflow: hidden;">
+                  <img src="mp1.webp" alt="Irán" style="width: 100%; height: 200px; object-fit: cover;">
+                  <div style="padding: 12px; color: white; font-size: 15px;">
+                    Irán alista misiles para posibles represalias contra bases de EE. UU., dicen funcionarios
+                  </div>
+                </div>
+        
+                <div style="width: 320px; flex-shrink: 0; background-color: #111; border-radius: 6px; overflow: hidden;">
+                  <img src="mp2.webp" alt="Guerra" style="width: 100%; height: 200px; object-fit: cover;">
+                  <div style="padding: 12px; color: white; font-size: 15px;">
+                    Sin una salida clara, la guerra entre Israel e Irán podría durar semanas
+                  </div>
+                </div>
+    
+                <div style="width: 320px; flex-shrink: 0; background-color: #111; border-radius: 6px; overflow: hidden;">
+                  <img src="mp3.webp" alt="Cristina" style="width: 100%; height: 200px; object-fit: cover;">
+                  <div style="padding: 12px; color: white; font-size: 15px;">
+                    Cristina Fernández de Kirchner es condenada a prisión en Argentina
+                  </div>
+                </div>
+        
+                <div style="width: 320px; flex-shrink: 0; background-color: #111; border-radius: 6px; overflow: hidden;">
+                  <img src="mp4.webp" alt="Colombia" style="width: 100%; height: 200px; object-fit: cover;">
+                  <div style="padding: 12px; color: white; font-size: 15px;">
+                    Atentado contra un senador colombiano en un acto de campaña
+                  </div>
+                </div>
+        
+                <div style="width: 320px; flex-shrink: 0; background-color: #111; border-radius: 6px; overflow: hidden;">
+                  <img src="mp5.webp" alt="Hamas" style="width: 100%; height: 200px; object-fit: cover;">
+                  <div style="padding: 12px; color: white; font-size: 15px;">
+                    Hamas lanza ataque sorpresivo mientras crecen tensiones regionales
+                  </div>
+                </div>
+        
+              </div>
+            </div>
+        
+            <button onclick="scrollGallery(1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); z-index: 2; background: rgba(0,0,0,0.5); color: white; border: none; font-size: 24px; padding: 10px; cursor: pointer;">→</button>
+        
+          </div>
+        </section>
+  
+  
+  
+  <script>
+    function scrollGallery(direction) {
+      const gallery = document.getElementById('galeria-scroll');
+      const scrollAmount = gallery.offsetWidth * 0.6;
+      gallery.scrollBy({
+        left: direction * scrollAmount,
+        behavior: 'smooth'
+      });
+    }
+  </script>
+    <section class="secciones">
+      <h4>Secciones</h4>
+      <ul>
+                    <a href="america-latina.html"><li>América Latina</li></a>
+  
+        <li>Estados Unidos</li>
+        <li>Mundo</li>
+        <li>Más Popular</li>
+        <a href="newsletters.html"><li>Newsletters</li></a>
+        <a href="campania.html"><li>Campaña del mes</li></a>
+        <li>Negocios</li>
+        <li>Ciencia y Tecnología</li>
+        <li>Cultura</li>
+        <li>Estilo y Deporte</li>
+        <li>Opinión</li>
+      </ul>
+    </section>
+  
+  
+    <footer class="footer" style="padding: 20px; background-color: #e6e6e6;">
+      <img src="nw-removebg-preview.png" alt="The New York Times Logo" width="200">
+      <div class="social-icons" id="social-icons" style="text-align: end; color: #000;">
+          <a href="https://www.facebook.com/nytimeses/" style="font-family: 'Raleway', sans-serif; font-weight: 700; text-decoration: none; color: #000;"><i class="bi bi-facebook"></i> New York Times en Español</a>
+      </div>
+      <div class="social-icons" style="text-align: end; color: #000;">
+          <a href="https://www.whatsapp.com/channel/0029VaYKhdv5q08fphYVt40M" style="font-family: 'Raleway', sans-serif; font-weight: 700; text-decoration: none; color: #000;"><i class="bi bi-whatsapp"></i> The New York Times en Español | Canal</a>
+      </div>
+      <div class="copy" style="text-align: center; color: #555;">
+          <p style="font-family: 'Raleway', sans-serif; font-weight: 500;">&copy; 2025 The New York Times Company</p>
+      </div>
+  </footer>
+  
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const abrirMenu = document.querySelector(".abrir-menu");
+      const cerrarMenu = document.querySelector(".cerrar-menu");
+      const menu = document.querySelector(".nav-menu");
+
+      abrirMenu.addEventListener("click", () => {
+        menu.classList.add("active");
+      });
+
+      cerrarMenu.addEventListener("click", () => {
+        menu.classList.remove("active");
+      });
+
+      const modal = document.getElementById("modal");
+      const modalTexto = document.getElementById("modal-texto");
+      const cerrarModal = document.querySelector(".cerrar-modal");
+
+      const contenidos = {
+        "gps": `
+    <div class="newsletter-card">
+  <h2 class="card-title">GPS am</h2>
+  <h3>Tu resumen diario para empezar informado</h3>
+  <p>Se publica de lunes a viernes, a partir de las 8 de la mañana. Está pensado para que en menos de cinco minutos puedas enterarte de lo más importante del día.</p>
+  <p>Con un tono directo, claro y confiable, GPS am reúne entre tres y cinco noticias clave, tanto nacionales como internacionales, acompañadas por un breve resumen y un enlace para profundizar. También incluye un dato destacado que te ayuda a entender el contexto general de la actualidad.</p>
+  <p>Si querés empezar cada mañana con información útil, rápida y curada, suscribite ahora y recibilo directo en tu correo.</p>
+
+  <form class="form">
+    <label for="email">¡Quiero recibirlo!</label>
+    <input type="email" id="email" placeholder="Ingresá tu email" required>
+    <button type="submit">Suscribirme</button>
+  </form>
+</div>
+
+        `,
+        "radar": `
+      <section class="newsletter-card">
+    <h2 class="card-title">Radar Cultural</h2>
+    <h3>Cultura, arte y recomendaciones</h3>
+    <p>Se publica todos los jueves por la tarde. Está pensado para acompañarte con ideas culturales, sugerencias y contenidos seleccionados para leer, mirar y escuchar.</p>
+    <p>Con un tono cercano y curado, Radar recomienda libros, series, películas, discos y agenda cultural para disfrutar el fin de semana. También podés encontrar entrevistas, reseñas y columnas que analizan la cultura pop, el arte y la actualidad creativa.</p>
+    <p>Si buscás inspiración para tus momentos libres, suscribite y recibí Radar cada semana en tu bandeja de entrada.</p>
+
+    <form class="form">
+      <label for="email">¡Quiero recibirlo!</label>
+      <input type="email" id="email" placeholder="Ingresá tu email" required>
+      <button type="submit">Suscribirme</button>
+    </form>
+  </section>
+        `,
+        "zoom": `
+           <section class="newsletter-card">
+    <h2 class="card-title">Zoom Latinoamerica</h2>
+    <h3>Una mirada profunda sobre la región</h3>
+    <p>Se publica todos los miércoles a las 10am. Está pensado para ofrecerte un análisis profundo y accesible sobre los temas que atraviesan a los países de América Latina.</p>
+    <p>Con un enfoque reflexivo y contextual, Zoom repasa un tema central de la semana —desde elecciones hasta movimientos sociales—, y ofrece una visión panorámica del continente. Incluye un resumen de noticias relevantes en distintos países, entrevistas o testimonios, y una infografía o dato clave para entender la región.</p>
+    <p>Si querés seguir la actualidad latinoamericana desde una perspectiva amplia y clara, suscribite ahora y recibilo directo en tu correo.</p>
+
+    <form class="form">
+      <label for="email">¡Quiero recibirlo!</label>
+      <input type="email" id="email" placeholder="Ingresá tu email" required>
+      <button type="submit">Suscribirme</button>
+    </form>
+  </section>
+        `,
+        "equilibrio": `
+   <section class="newsletter-card">
+    <h2 class="card-title">Equilibrio</h2>
+    <h3>Bienestar, hábitos y vida cotidiana con intención</h3>
+    <p>Se publica los Martes y Jueves por la mañana. Está pensado para ayudarte a encontrar un mejor balance entre trabajo, salud y tiempo personal.
+    </p>
+    <p>Con un tono empático y práctico, Equilibrio propone recetas accesibles, consejos de salud mental, ideas de organización, y tips para cuidar tu bienestar físico y emocional. También incluye reflexiones breves y recomendaciones para pequeños cambios con impacto.</p>
+    <p>
+        Si querés incorporar hábitos saludables y vivir de forma más consciente, suscribite y empezá a recibirlo cada semana.</p>
+
+    <form class="form">
+      <label for="email">¡Quiero recibirlo!</label>
+      <input type="email" id="email" placeholder="Ingresá tu email" required>
+      <button type="submit">Suscribirme</button>
+    </form>
+  </section>
+        `
+      };
+
+      document.querySelectorAll(".card").forEach(card => {
+        card.addEventListener("click", () => {
+          const id = card.getAttribute("data-id");
+          if (contenidos[id]) {
+            modalTexto.innerHTML = contenidos[id];
+            modal.style.display = "block";
+          }
+        });
+      });
+
+      cerrarModal.onclick = () => {
+        modal.style.display = "none";
+      };
+
+      window.onclick = (e) => {
+        if (e.target == modal) {
+          modal.style.display = "none";
+        }
+      };
+    });
+  </script>
+
+</body>
+</html>
